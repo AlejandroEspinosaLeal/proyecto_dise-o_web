@@ -33,7 +33,7 @@ También la utilicé al principio para que me diese la idea de este proyecto: Ge
 
 **Modelo usado:** un asistente de IA (OpenCode)
 
-He usado la IA para montar la primera versión de la maquetación. Le pasé mi wireframe y los tokens de Figma (los purple, slate, red, green y yellow, el espaciado y los radios) y me devolvió el HTML de las 11 pantallas y el Sass repartido en carpetas ITCSS, que compila a un solo `css/main.css`. El modo oscuro va con `light-dark()` en los tokens semánticos y los breakpoints en `rem` con variables de Sass. También dejó dos container queries, en la cuadrícula de juegos y en la lista de jugadores.
+He usado la IA para montar la primera versión de la maquetación. Le pasé mi wireframe y los tokens de Figma (los purple, slate, red, green y yellow, el espaciado y los radios) y me devolvió el HTML de las 11 pantallas.
 
 Lo que he cambiado yo al revisarlo:
 
