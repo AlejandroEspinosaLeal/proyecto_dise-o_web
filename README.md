@@ -1,10 +1,10 @@
-# SquadMatch — Órbita 3: maquetación
+# SquadMatch: Órbita 3, maquetación
 
 **Aplicación publicada:** https://alejandroespinosaleal.github.io/proyecto_dise-o_web/
 **Página de componentes:** https://alejandroespinosaleal.github.io/proyecto_dise-o_web/componentes.html
 **Autor:** Alejandro Espinosa Leal · **Módulo:** Diseño de Interfaces Web
 
-Maquetación en HTML + Sass (ITCSS/BEM) de SquadMatch a partir del sistema de diseño de la Órbita 2. La corrección empieza por [`ORBITA3.md`](./ORBITA3.md).
+Aquí está mi maquetación de SquadMatch en HTML y Sass, pasada desde el sistema de Figma de la Órbita 2. La corrección empieza por [`ORBITA3.md`](./ORBITA3.md).
 
 ## Pantallas (una por archivo, enlazadas y adaptables web/móvil)
 
@@ -29,7 +29,7 @@ npm run dev    # vigila scss/ y recompila css/main.css al guardar
 npm run build  # CSS comprimido para publicar
 ```
 
-Un solo `css/main.css` (compilado desde `scss/main.scss` con capas ITCSS) lo enlazan todas las pantallas. La carpeta `node_modules/` está en `.gitignore`; el `css/main.css` compilado sí se sube, porque lo sirve GitHub Pages.
+Todas las pantallas cargan el mismo `css/main.css`, compilado desde `scss/main.scss` con las capas de ITCSS. `node_modules/` está en el `.gitignore`. El `main.css` compilado sí va subido, porque es el que sirve GitHub Pages.
 
 ---
 

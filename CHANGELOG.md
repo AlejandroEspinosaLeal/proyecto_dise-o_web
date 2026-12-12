@@ -29,19 +29,18 @@ También la utilicé al principio para que me diese la idea de este proyecto: Ge
 
 ---
 
-## Órbita 3 — Maquetación de SquadMatch
+## Órbita 3: maquetación de SquadMatch
 
-**Modelo usado:** asistente de IA (OpenCode / Muse)
+**Modelo usado:** un asistente de IA (OpenCode)
 
-### Añadido
+He usado la IA para montar la primera versión de la maquetación. Le pasé mi wireframe y los tokens de Figma (los purple, slate, red, green y yellow, el espaciado y los radios) y me devolvió el HTML de las 11 pantallas y el Sass repartido en carpetas ITCSS, que compila a un solo `css/main.css`. El modo oscuro va con `light-dark()` en los tokens semánticos y los breakpoints en `rem` con variables de Sass. También dejó dos container queries, en la cuadrícula de juegos y en la lista de jugadores.
 
-- Estructura del proyecto: un HTML por pantalla (11 pantallas del wireframe enlazadas entre sí, incluidas `04-web-elegir-juego.html`, `05-web-verificacion-cuenta.html` y `06-crear-perfil.html`) más `componentes.html`, y el CSS organizado en Sass con carpetas ITCSS (`settings/`, `tools/`, `generic/`, `elements/`, `objects/`, `components/`, `utilities/`) que compila a un único `css/main.css`.
-- Tokens llevados desde Figma (primitivos purple/slate/red/green/yellow, semánticos de color con `light-dark()`, espaciado y radios en `rem`, escala tipográfica).
-- Componentes con variantes y estados (botón, campo, chip, segmentado, pasos, panel, badge, avatar, opción de juego, tarjeta de jugador, barra lateral, alerta, mensajes, valoración y diálogo) y página `componentes.html` para verlos todos.
-- Modo oscuro con `light-dark()`, breakpoints en `rem`, container queries en la cuadrícula de juegos y en la lista de jugadores, y transiciones respetando `prefers-reduced-motion` (`no-preference`).
-- `ORBITA3.md` con las decisiones de la órbita y esta sección del `CHANGELOG.md`.
+Lo que he cambiado yo al revisarlo:
 
-### Uso de IA en la Órbita 3
+* **Nombres de los tokens.** Los he dejado como están en Figma (`--purple-600`, `--color-primary`…). La IA devolvía valores escritos a mano y los he sustituido por tokens. En los componentes solo quedan tokens semánticos.
+* **Textos sueltos.** En el login el título venía como «Crea tu cuenta» y lo he cambiado a «Inicia sesión». Quité un botón de «+ Nueva búsqueda» que salía en dos pantallas y no estaba en mi diseño.
+* **Contraste del error.** El red-500 se quedaba en 3,76:1 como texto pequeño, así que creé dos tokens derivados (`--color-error-text` y `--color-danger-bg`). Queda apuntado en `ORBITA3.md` para añadirlos a Figma.
+* **Nombres de archivo.** Las pantallas 04, 05 y 06 se llaman como los frames de Figma (`04-web-elegir-juego.html`, `05-web-verificacion-cuenta.html`, `06-crear-perfil.html`) para encontrarlas sin buscar.
+* **Revisión del HTML.** Comprobé que no hubiera `<div>` ni `<span>`, que cada pantalla tuviera un solo `<main>` y un solo `<h1>`, y que el Sass compila sin errores con `npm run build`.
 
-- Uso de un asistente de IA para generar la maquetación inicial (estructura de carpetas, parciales SCSS y HTML de las 11 pantallas) a partir del diseño de la Órbita 2 y de los apuntes de la Órbita 3, y para redactar los textos de apoyo (`README.md` y `ORBITA3.md`).
-- Revisión posterior: comprobar que los nombres de los tokens coinciden con las variables de Figma, que los componentes solo usan tokens semánticos, que el HTML es semántico (sin `<div>` ni `<span>`) y que el Sass compila sin errores. La IA no conoce los tokens propios del proyecto, así que cualquier valor devuelto con números escritos a mano se ha sustituido por el token correspondiente antes de entregar.
+El detalle de las decisiones de esta órbita está en `ORBITA3.md`.
