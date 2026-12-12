@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Menú principal · SquadMatch</title>
+  <meta name="description" content="Tu menú principal de SquadMatch: busca jugadores ahora o invita a un compañero guardado.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="app-layout">
+  <header class="app-sidebar">
+    <section class="brand" aria-label="SquadMatch">
+      <p class="brand__mark" aria-hidden="true">L</p>
+      <p class="brand__name">SquadMatch</p>
+    </section>
+    <nav class="app-sidebar__nav" aria-label="Principal">
+      <ul class="app-sidebar__list" role="list">
+        <li><a class="app-sidebar__link" href="menu-principal.html" aria-current="page">Menu</a></li>
+        <li><a class="app-sidebar__link" href="buscar-companeros.html">Buscar Compañeros</a></li>
+        <li><a class="app-sidebar__link" href="chat.html">Chats y Quedadas</a></li>
+      </ul>
+    </nav>
+    <section class="app-sidebar__profile" aria-label="Tu perfil">
+      <p class="avatar avatar--sm" aria-hidden="true">AV</p>
+      <section>
+        <p class="app-sidebar__user">Jugador_1</p>
+        <p class="app-sidebar__rating">★ 4.9 (42)</p>
+      </section>
+    </section>
+  </header>
+  <main class="app-main">
+    <header class="app-main__header">
+      <h1>Bienvenido_Jugador_1</h1>
+    </header>
+    <section class="panel matchmaking" aria-labelledby="matchmaking-title">
+      <p class="eyebrow">Matchmaking rápido</p>
+      <h2 id="matchmaking-title">¿Listo para jugar hoy?</h2>
+      <section class="matchmaking__actions" aria-label="Acciones de búsqueda">
+        <p><a class="button" href="buscar-companeros.html">Buscar jugadores ahora</a></p>
+        <p><a href="buscar-companeros.html">Modificar Filtros</a></p>
+      </section>
+    </section>
+    <section class="panel app-main__section stack" aria-labelledby="saved-title">
+      <h2 id="saved-title">Compañeros Guardados</h2>
+      <article class="player-card">
+        <p class="avatar" aria-hidden="true">S</p>
+        <section class="player-card__body">
+          <h3 class="player-card__name">jugador_2</h3>
+          <p class="player-card__meta">En línea · En el lobby</p>
+        </section>
+        <a class="button" href="chat.html">Invitar</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

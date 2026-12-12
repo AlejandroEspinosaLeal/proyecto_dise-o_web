@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Selecciona tu juego · SquadMatch</title>
+  <meta name="description" content="Elige tu juego competitivo principal para empezar a personalizar tu perfil.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <main class="onboarding container stack">
+    <header class="stack">
+      <nav aria-label="Progreso de registro">
+        <ol class="steps" role="list">
+          <li class="steps__item" aria-current="step">1. Selección de Juego</li>
+          <li class="steps__item">2. Conexión de Cuenta</li>
+          <li class="steps__item">3. Perfil de Jugador</li>
+        </ol>
+      </nav>
+      <h1>Selecciona tu juego competitivo principal</h1>
+    </header>
+    <form class="stack" action="05-web-verificacion-cuenta.html" method="get">
+      <fieldset>
+        <legend class="visually-hidden">Juego competitivo principal</legend>
+        <ul class="grid game-grid" role="list">
+          <li>
+            <label class="game-option">
+              <input class="visually-hidden" type="radio" name="juego" value="valorant" checked>
+              <strong class="game-option__badge badge badge--selected">Seleccionado</strong>
+              <strong class="game-option__icon" aria-hidden="true">V</strong>
+              <strong class="game-option__name">Valorant</strong>
+            </label>
+          </li>
+          <li>
+            <label class="game-option">
+              <input class="visually-hidden" type="radio" name="juego" value="league-of-legends">
+              <strong class="game-option__icon" aria-hidden="true">LoL</strong>
+              <strong class="game-option__name">League of Legends</strong>
+            </label>
+          </li>
+          <li>
+            <label class="game-option">
+              <input class="visually-hidden" type="radio" name="juego" value="cs2">
+              <strong class="game-option__icon" aria-hidden="true">CS2</strong>
+              <strong class="game-option__name">Counter-Strike 2</strong>
+            </label>
+          </li>
+          <li>
+            <label class="game-option">
+              <input class="visually-hidden" type="radio" name="juego" value="rocket-league">
+              <strong class="game-option__icon" aria-hidden="true">RL</strong>
+              <strong class="game-option__name">Rocket League</strong>
+            </label>
+          </li>
+        </ul>
+      </fieldset>
+      <p class="onboarding__actions">
+        <button class="button onboarding__submit" type="submit">Conectar cuenta</button>
+      </p>
+    </form>
+  </main>
+</body>
+</html>

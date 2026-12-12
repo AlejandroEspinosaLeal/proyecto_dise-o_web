@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Componentes · SquadMatch</title>
+  <meta name="description" content="Página de componentes de SquadMatch: variantes y estados de botones, campos, tarjetas, avisos y diálogo.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <main class="onboarding container stack">
+    <header class="stack">
+      <h1>Componentes</h1>
+      <p>Todos los componentes del sistema con sus variantes y estados. El modo claro/oscuro sigue la preferencia del sistema operativo: actívalo en tu sistema o en el panel Renderizado del inspector para ver los dos modos.</p>
+      <p><a href="index.html">Volver al inicio</a></p>
+    </header>
+
+    <section class="panel stack" aria-labelledby="comp-pantallas">
+      <h2 id="comp-pantallas">Todas las pantallas</h2>
+      <p>Enlaces directos a cada pantalla (la versión web y la móvil son la misma página, adaptable):</p>
+      <nav aria-label="Todas las pantallas">
+        <ul class="stack" role="list">
+          <li><a href="index.html">Inicio — Comienza ahora</a></li>
+          <li><a href="registro.html">Crea tu cuenta (registro)</a></li>
+          <li><a href="iniciar-sesion.html">Iniciar sesión</a></li>
+          <li><a href="04-web-elegir-juego.html">Elegir juego</a></li>
+          <li><a href="05-web-verificacion-cuenta.html">Verificación de cuenta / Verifica tu nivel</a></li>
+          <li><a href="06-crear-perfil.html">Crear perfil / Personaliza tu perfil</a></li>
+          <li><a href="menu-principal.html">Menú principal</a></li>
+          <li><a href="buscar-companeros.html">Buscar compañeros</a></li>
+          <li><a href="jugadores-compatibles.html">Jugadores compatibles</a></li>
+          <li><a href="chat.html">Sala de chat y quedada</a></li>
+          <li><a href="valorar-companero.html">Partida finalizada / Valorar compañero</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section class="panel stack" aria-labelledby="comp-botones">
+      <h2 id="comp-botones">Botones</h2>
+      <p class="cluster">
+        <button class="button" type="button">Principal</button>
+        <button class="button button--secondary" type="button">Secundario</button>
+        <button class="button button--danger" type="button">Peligro</button>
+        <button class="button" type="button" disabled>Desactivado</button>
+      </p>
+      <p>Recorre los botones con el tabulador para ver el foco (<code>:focus-visible</code>). Un enlace con aspecto de botón usa la misma clase:</p>
+      <p><a class="button" href="index.html">Enlace-botón</a></p>
+    </section>
+
+    <section class="panel stack" aria-labelledby="comp-marca">
+      <h2 id="comp-marca">Marca</h2>
+      <section class="brand" aria-label="SquadMatch">
+        <p class="brand__mark" aria-hidden="true">L</p>
+        <p class="brand__name">SquadMatch</p>
+      </section>
+      <section class="cluster" aria-label="Tamaños de avatar">
+        <p class="avatar" aria-hidden="true">J2</p>
+        <p class="avatar avatar--sm" aria-hidden="true">AV</p>
+        <p class="avatar avatar--lg" aria-hidden="true">J2</p>
+      </section>
+    </section>
+
+    <section class="panel stack" aria-labelledby="comp-campos">
+      <h2 id="comp-campos">Campos de formulario</h2>
+      <section class="field">
+        <label class="field__label" for="ejemplo-nombre">Nombre de jugador</label>
+        <input class="input" type="text" id="ejemplo-nombre" name="ejemplo-nombre" placeholder="Jugador_1">
+      </section>
+      <section class="field">
+        <label class="field__label" for="ejemplo-correo">Correo electrónico (prueba a borrarlo y salir del campo)</label>
+        <input class="input" type="email" id="ejemplo-correo" name="ejemplo-correo" value="correo-sin-arroba" required aria-describedby="ejemplo-correo-error">
+        <p class="field__error" id="ejemplo-correo-error">Escribe un correo electrónico válido.</p>
+      </section>
+      <section class="field">
+        <label class="field__label" for="ejemplo-desactivado">Campo desactivado</label>
+        <input class="input" type="text" id="ejemplo-desactivado" name="ejemplo-desactivado" value="Platino 2" disabled>
+      </section>
+      <section class="field">
+        <label class="field__label" for="ejemplo-rango">Rango</label>
+        <select class="select" id="ejemplo-rango" name="ejemplo-rango">
+          <option value="platino" selected>Platino</option>
+          <option value="oro">Oro</option>
+          <option value="diamante">Diamante</option>
+        </select>
+      </section>
+      <p class="cluster">
+        <label class="check">
+          <input class="check__input" type="checkbox" name="ejemplo-micro" checked>
+          Micrófono activo
+        </label>
+        <label class="chip">
+          <input class="visually-hidden" type="checkbox" name="ejemplo-rol" value="mid-lane" checked>
+          Mid Lane
+        </label>
+      </p>
+    </section>
+
+    <section class="panel stack" aria-labelledby="comp-acceso">
+      <h2 id="comp-acceso">Acceso y progreso</h2>
+      <nav class="segmented" aria-label="Tipo de acceso (ejemplo)">
+        <a class="segmented__option" href="componentes.html" aria-current="page">Crear cuenta</a>
+        <a class="segmented__option" href="componentes.html">Ya soy miembro</a>
+      </nav>
+      <nav aria-label="Progreso (ejemplo)">
+        <ol class="steps" role="list">
+          <li class="steps__item" aria-current="step">1. Selección de Juego</li>
+          <li class="steps__item">2. Conexión de Cuenta</li>
+          <li class="steps__item">3. Perfil de Jugador</li>
+        </ol>
+      </nav>
+    </section>
+
+    <section class="panel stack" aria-labelledby="comp-juego">
+      <h2 id="comp-juego">Juego, etiquetas y tarjeta de jugador</h2>
+      <section class="cluster" aria-label="Variantes de etiqueta">
+        <p class="badge badge--selected">Seleccionado</p>
+        <p class="badge badge--free">Libre</p>
+        <p class="badge badge--full">Completa</p>
+      </section>
+      <ul class="grid" role="list">
+        <li>
+          <label class="game-option">
+            <input class="visually-hidden" type="radio" name="ejemplo-juego" value="valorant" checked>
+            <strong class="game-option__badge badge badge--selected">Seleccionado</strong>
+            <strong class="game-option__icon" aria-hidden="true">V</strong>
+            <strong class="game-option__name">Valorant</strong>
+          </label>
+        </li>
+        <li>
+          <article class="player-card">
+            <p class="avatar" aria-hidden="true">S</p>
+            <section class="player-card__body">
+              <h3 class="player-card__name">jugador_2</h3>
+              <p class="player-card__meta">En línea · En el lobby</p>
+            </section>
+            <button class="button" type="button">Invitar</button>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel panel--featured stack" aria-labelledby="comp-panel">
+      <h2 id="comp-panel">Panel destacado</h2>
+      <p>Variante <code>panel--featured</code> con el borde en el color principal.</p>
+    </section>
+
+    <section class="panel stack" aria-labelledby="comp-avisos">
+      <h2 id="comp-avisos">Avisos y mensajes</h2>
+      <p class="alert alert--success" role="status"><strong>Partida guardada.</strong> jugador_2 es ahora tu compañero fijo.</p>
+      <p class="alert alert--error" role="status"><strong>No se ha podido guardar.</strong> Inténtalo de nuevo en unos segundos.</p>
+      <ul class="message-list" role="list">
+        <li><p class="message">¡Hola! ¿Jugamos una?</p></li>
+        <li><p class="message message--own">¡Claro! Estoy en Platino 2.</p></li>
+      </ul>
+    </section>
+
+    <section class="panel stack" aria-labelledby="comp-valoracion">
+      <h2 id="comp-valoracion">Valoración</h2>
+      <fieldset>
+        <legend class="visually-hidden">Tu valoración de 1 a 5 estrellas (ejemplo)</legend>
+        <section class="rating">
+          <label class="rating__option">
+            <input class="visually-hidden" type="radio" name="ejemplo-valoracion" value="5" checked aria-label="5 estrellas">★</label>
+          <label class="rating__option">
+            <input class="visually-hidden" type="radio" name="ejemplo-valoracion" value="4" aria-label="4 estrellas">★</label>
+          <label class="rating__option">
+            <input class="visually-hidden" type="radio" name="ejemplo-valoracion" value="3" aria-label="3 estrellas">★</label>
+          <label class="rating__option">
+            <input class="visually-hidden" type="radio" name="ejemplo-valoracion" value="2" aria-label="2 estrellas">★</label>
+          <label class="rating__option">
+            <input class="visually-hidden" type="radio" name="ejemplo-valoracion" value="1" aria-label="1 estrella">★</label>
+        </section>
+      </fieldset>
+      <dialog class="dialog" open aria-labelledby="ejemplo-dialogo-title">
+        <h3 id="ejemplo-dialogo-title">¿Cancelar la reserva?</h3>
+        <p>Ejemplo de diálogo del sistema. En la aplicación real se abrirá con JavaScript en DWEC.</p>
+        <form class="dialog__actions" method="dialog">
+          <button class="button button--secondary" type="submit">Mantener</button>
+          <button class="button button--danger" type="submit">Sí, cancelar</button>
+        </form>
+      </dialog>
+    </section>
+  </main>
+</body>
+</html>

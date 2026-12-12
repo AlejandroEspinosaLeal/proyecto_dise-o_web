@@ -1,3 +1,38 @@
+# SquadMatch — Órbita 3: maquetación
+
+**Aplicación publicada:** https://alejandroespinosaleal.github.io/proyecto_dise-o_web/
+**Página de componentes:** https://alejandroespinosaleal.github.io/proyecto_dise-o_web/componentes.html
+**Autor:** Alejandro Espinosa Leal · **Módulo:** Diseño de Interfaces Web
+
+Maquetación en HTML + Sass (ITCSS/BEM) de SquadMatch a partir del sistema de diseño de la Órbita 2. La corrección empieza por [`ORBITA3.md`](./ORBITA3.md).
+
+## Pantallas (una por archivo, enlazadas y adaptables web/móvil)
+
+1. [`index.html`](./index.html) — Inicio / comienza ahora
+2. [`registro.html`](./registro.html) — Crea tu cuenta
+3. [`iniciar-sesion.html`](./iniciar-sesion.html) — Ya soy miembro
+4. [`04-web-elegir-juego.html`](./04-web-elegir-juego.html) — Elige tu juego (frame `04_Web_Elegir_Juego`)
+5. [`05-web-verificacion-cuenta.html`](./05-web-verificacion-cuenta.html) — Verifica tu nivel (frame `05_Web_Verificacion_Cuenta`)
+6. [`06-crear-perfil.html`](./06-crear-perfil.html) — Crea tu perfil (frame `06_Crear_perfil`)
+7. [`menu-principal.html`](./menu-principal.html) — Menú principal
+8. [`buscar-companeros.html`](./buscar-companeros.html) — Buscar compañeros de Equipo
+9. [`jugadores-compatibles.html`](./jugadores-compatibles.html) — Jugadores Compatibles
+10. [`chat.html`](./chat.html) — Sala de Chat y Quedada
+11. [`valorar-companero.html`](./valorar-companero.html) — Partida Finalizada
+12. [`componentes.html`](./componentes.html) — Página de componentes
+
+## Compilar
+
+```sh
+npm install
+npm run dev    # vigila scss/ y recompila css/main.css al guardar
+npm run build  # CSS comprimido para publicar
+```
+
+Un solo `css/main.css` (compilado desde `scss/main.scss` con capas ITCSS) lo enlazan todas las pantallas. La carpeta `node_modules/` está en `.gitignore`; el `css/main.css` compilado sí se sube, porque lo sirve GitHub Pages.
+
+---
+
 # Proyecto Órbita 1: Diseñar para que funcione
 **Autor:** Alejandro Espinosa Leal  
 **Módulo:** Diseño de Interfaces Web  

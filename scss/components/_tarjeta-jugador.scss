@@ -1,0 +1,37 @@
+.player-card {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface-card);
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    flex: 1 1 12rem;
+    min-inline-size: 0;
+  }
+
+  &__name {
+    font: var(--font-heading-3);
+  }
+
+  &__meta {
+    color: var(--color-text-secondary);
+    font: var(--font-label);
+  }
+}
+
+.players {
+  container-type: inline-size;
+
+  @container (width >= 36rem) {
+    .player-card__meta {
+      color: var(--color-text-primary);
+    }
+  }
+}

@@ -1,0 +1,77 @@
+@use "../settings/puntos-de-corte" as *;
+@use "../tools/mezclas" as *;
+
+.app-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: var(--space-lg) var(--space-md);
+  border-block-end: 1px solid var(--color-border-soft);
+  background-color: var(--color-surface-card);
+
+  @include from($bp-md) {
+    position: sticky;
+    inset-block-start: 0;
+    block-size: 100dvh;
+    border-block-end: 0;
+    border-inline-end: 1px solid var(--color-border-soft);
+  }
+
+  &__nav {
+    flex: 1;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-md);
+    color: var(--color-text-primary);
+    font: var(--font-label);
+    text-decoration: none;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: background-color var(--duration-fast) ease;
+    }
+
+    &:hover {
+      background-color: color-mix(in oklch, var(--color-primary), transparent 90%);
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+
+    &[aria-current="page"] {
+      background-color: var(--color-primary);
+      color: var(--color-on-primary);
+    }
+  }
+
+  &__profile {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm);
+    border: 1px solid var(--color-border-soft);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface);
+  }
+
+  &__user {
+    font: var(--font-label);
+    color: var(--color-text-primary);
+  }
+
+  &__rating {
+    color: var(--color-text-secondary);
+    font: var(--font-label);
+  }
+}

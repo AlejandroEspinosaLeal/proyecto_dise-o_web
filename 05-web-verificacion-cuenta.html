@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Verifica tu nivel · SquadMatch</title>
+  <meta name="description" content="Conecta tu cuenta del juego o declara tu rango manualmente para verificar tu nivel.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <main class="onboarding container stack">
+    <header class="stack">
+      <nav aria-label="Progreso de registro">
+        <ol class="steps" role="list">
+          <li class="steps__item">1. Selección de Juego</li>
+          <li class="steps__item" aria-current="step">2. Conexión de Cuenta</li>
+          <li class="steps__item">3. Perfil de Jugador</li>
+        </ol>
+      </nav>
+      <h1>Verifica tu nivel</h1>
+    </header>
+    <section class="grid" aria-label="Opciones para verificar el nivel">
+      <form class="panel option-card" action="06-crear-perfil.html" method="get">
+        <p class="option-card__eyebrow">Opción automática</p>
+        <h2>Conectar cuenta</h2>
+        <p>Vincula tu cuenta del juego y detectamos tu rango sin que tengas que escribirlo.</p>
+        <p class="option-card__spacer" aria-hidden="true"></p>
+        <button class="button button--block" type="submit">Conectar cuenta</button>
+      </form>
+      <form class="panel option-card" action="06-crear-perfil.html" method="get">
+        <h2>Declarar manualmente</h2>
+        <p class="option-card__spacer" aria-hidden="true"></p>
+        <section class="field">
+          <label class="field__label" for="rango">Rango</label>
+          <select class="select" id="rango" name="rango" required aria-describedby="rango-error">
+            <option value="" selected>Elige tu rango</option>
+            <option value="hierro">Hierro</option>
+            <option value="bronce">Bronce</option>
+            <option value="plata">Plata</option>
+            <option value="oro">Oro</option>
+            <option value="platino">Platino</option>
+            <option value="diamante">Diamante</option>
+            <option value="inmortal">Inmortal</option>
+            <option value="radiante">Radiante</option>
+          </select>
+          <p class="field__error" id="rango-error">Elige un rango para continuar.</p>
+        </section>
+        <button class="button button--secondary button--block" type="submit">Continuar sin verificación</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

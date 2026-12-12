@@ -1,0 +1,60 @@
+@use "../tools/mezclas" as *;
+
+.game-option {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  min-height: 14rem;
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-card);
+  color: var(--color-text-primary);
+  cursor: pointer;
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    inline-size: 4rem;
+    aspect-ratio: 1;
+    margin-block-start: var(--space-xl);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-border-soft);
+    color: var(--color-text-secondary);
+    font: var(--font-heading-2);
+  }
+
+  &__name {
+    font: var(--font-heading-3);
+    text-align: center;
+  }
+
+  &__badge {
+    position: absolute;
+    block-start: var(--space-sm);
+    inset-inline-end: var(--space-sm);
+  }
+
+  &:has(input:checked) {
+    border-color: var(--color-primary);
+    border-width: 2px;
+    background-color: color-mix(in oklch, var(--color-primary), transparent 92%);
+  }
+
+  &:has(input:focus-visible) {
+    @include focus-ring;
+  }
+}
+
+.game-grid {
+  container-type: inline-size;
+
+  @container (width >= 40rem) {
+    .game-option__icon {
+      inline-size: 6rem;
+      font-size: 2rem;
+    }
+  }
+}

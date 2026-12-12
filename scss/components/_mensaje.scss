@@ -1,0 +1,24 @@
+.message-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+
+  li {
+    display: flex;
+  }
+}
+
+.message {
+  max-inline-size: 75%;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-chat-other);
+  color: var(--color-text-primary);
+  margin-inline-end: auto;
+
+  &--own {
+    margin-inline-start: auto;
+    margin-inline-end: 0;
+    background-color: var(--color-chat-own);
+  }
+}

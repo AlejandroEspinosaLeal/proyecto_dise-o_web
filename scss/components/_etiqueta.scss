@@ -1,0 +1,25 @@
+.badge {
+  --badge-color: var(--color-primary);
+
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.75rem;
+  padding: var(--space-xs) var(--space-sm);
+  border: 2px solid var(--badge-color);
+  border-radius: var(--radius-full);
+  color: var(--color-text-primary);
+  font: var(--font-label);
+
+  &--selected {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  &--free {
+    --badge-color: var(--color-success);
+  }
+
+  &--full {
+    --badge-color: var(--color-error);
+  }
+}

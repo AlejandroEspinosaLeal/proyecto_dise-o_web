@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Buscar compañeros de equipo · SquadMatch</title>
+  <meta name="description" content="Elige rango, modo de juego, rol y preferencias para buscar jugadores compatibles.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="app-layout">
+  <header class="app-sidebar">
+    <section class="brand" aria-label="SquadMatch">
+      <p class="brand__mark" aria-hidden="true">L</p>
+      <p class="brand__name">SquadMatch</p>
+    </section>
+    <nav class="app-sidebar__nav" aria-label="Principal">
+      <ul class="app-sidebar__list" role="list">
+        <li><a class="app-sidebar__link" href="menu-principal.html">Menu</a></li>
+        <li><a class="app-sidebar__link" href="buscar-companeros.html" aria-current="page">Buscar Compañeros</a></li>
+        <li><a class="app-sidebar__link" href="chat.html">Chats y Quedadas</a></li>
+      </ul>
+    </nav>
+    <section class="app-sidebar__profile" aria-label="Tu perfil">
+      <p class="avatar avatar--sm" aria-hidden="true">AV</p>
+      <section>
+        <p class="app-sidebar__user">Jugador_1</p>
+        <p class="app-sidebar__rating">★ 4.9 (42)</p>
+      </section>
+    </section>
+  </header>
+  <main class="app-main">
+    <header class="app-main__header">
+      <h1>Buscar compañeros de Equipo</h1>
+    </header>
+    <form class="panel stack" action="jugadores-compatibles.html" method="get">
+      <fieldset>
+        <legend class="form-legend">Rango y modo de juego</legend>
+        <section class="search-row">
+          <section class="field">
+            <label class="field__label" for="rango">Rango</label>
+            <select class="select" id="rango" name="rango" required>
+              <option value="platino-iv-i" selected>Platino IV - Platino I</option>
+              <option value="oro-platino">Oro IV - Platino I</option>
+              <option value="platino-diamante">Platino IV - Diamante II</option>
+              <option value="diamante">Diamante II - Diamante IV</option>
+            </select>
+          </section>
+          <section class="field">
+            <label class="field__label" for="modo">Modo</label>
+            <select class="select" id="modo" name="modo" required>
+              <option value="solo-duo" selected>Clasificatoria (Solo/Duo)</option>
+              <option value="flex">Clasificatoria (Flex)</option>
+              <option value="normal">Normal</option>
+              <option value="arena">Arena</option>
+            </select>
+          </section>
+        </section>
+      </fieldset>
+      <fieldset>
+        <legend class="form-legend">Rol o posición que buscas</legend>
+        <ul class="cluster" role="list">
+          <li>
+            <label class="chip">
+              <input class="visually-hidden" type="checkbox" name="roles" value="mid-lane" checked>
+              Mid Lane
+            </label>
+          </li>
+          <li>
+            <label class="chip">
+              <input class="visually-hidden" type="checkbox" name="roles" value="jungla">
+              Jungla
+            </label>
+          </li>
+          <li>
+            <label class="chip">
+              <input class="visually-hidden" type="checkbox" name="roles" value="adc">
+              ADC
+            </label>
+          </li>
+        </ul>
+      </fieldset>
+      <fieldset>
+        <legend class="form-legend">Preferencias de equipo</legend>
+        <ul class="stack" role="list">
+          <li>
+            <label class="check">
+              <input class="check__input" type="checkbox" name="microfono" value="obligatorio" checked>
+              Micrófono obligatorio (Voz activa)
+            </label>
+          </li>
+          <li>
+            <label class="check">
+              <input class="check__input" type="checkbox" name="karma" value="4.5" checked>
+              Priorizar buen Karma (★ 4.5 o más)
+            </label>
+          </li>
+        </ul>
+      </fieldset>
+      <button class="button button--block" type="submit">Buscar jugadores compatibles</button>
+    </form>
+  </main>
+</body>
+</html>

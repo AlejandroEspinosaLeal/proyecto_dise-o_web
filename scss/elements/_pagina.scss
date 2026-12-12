@@ -1,0 +1,36 @@
+body {
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font: var(--font-body);
+}
+
+h1 {
+  font: var(--font-heading-1);
+  margin: 0;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+h2 {
+  font: var(--font-heading-2);
+  margin: 0;
+  text-wrap: balance;
+}
+
+h3 {
+  font: var(--font-heading-3);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+::selection {
+  background-color: var(--purple-300);
+}

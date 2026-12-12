@@ -1,0 +1,11 @@
+{
+  "name": "squadmatch-orbita3",
+  "private": true,
+  "scripts": {
+    "dev": "sass --watch scss/main.scss:css/main.css",
+    "build": "sass --style=compressed --no-source-map scss/main.scss:css/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}

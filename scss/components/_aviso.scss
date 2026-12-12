@@ -1,0 +1,17 @@
+.alert {
+  --alert-accent: var(--color-primary);
+
+  padding: var(--space-md);
+  border-inline-start: 4px solid var(--alert-accent);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-card);
+  color: var(--color-text-primary);
+
+  &--success {
+    --alert-accent: var(--color-success);
+  }
+
+  &--error {
+    --alert-accent: var(--color-error);
+  }
+}

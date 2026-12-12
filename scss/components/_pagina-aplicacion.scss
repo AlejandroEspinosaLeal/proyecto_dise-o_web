@@ -1,0 +1,104 @@
+@use "../settings/puntos-de-corte" as *;
+@use "../tools/mezclas" as *;
+
+.app-main {
+  min-inline-size: 0;
+  padding: var(--space-lg) var(--space-md);
+  background-color: var(--color-surface);
+
+  @include from($bp-md) {
+    padding: var(--space-xl);
+  }
+
+  &__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    margin-block-end: var(--space-lg);
+  }
+
+  &__section {
+    margin-block-start: var(--space-xl);
+  }
+}
+
+.eyebrow {
+  color: var(--color-text-secondary);
+  font: var(--font-label);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.matchmaking {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  align-items: flex-start;
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-lg);
+    inline-size: 100%;
+    min-inline-size: 0;
+  }
+}
+
+.search-row {
+  display: grid;
+  gap: var(--space-md);
+
+  @include from($bp-md) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.chat-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-md);
+  margin-block-end: var(--space-lg);
+
+  &__title {
+    flex: 1 1 14rem;
+  }
+
+  &__meta {
+    color: var(--color-text-secondary);
+    font: var(--font-label);
+  }
+}
+
+.chat-form {
+  margin-block-start: var(--space-lg);
+
+  &__input {
+    flex: 1 1 12rem;
+  }
+}
+
+.rating-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  max-inline-size: 44rem;
+  margin-inline: auto;
+  text-align: center;
+
+  &__meta {
+    color: var(--color-text-secondary);
+    font: var(--font-label);
+  }
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    inline-size: min(100%, 28rem);
+  }
+}

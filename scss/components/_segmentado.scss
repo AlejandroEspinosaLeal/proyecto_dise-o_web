@@ -1,0 +1,36 @@
+@use "../tools/mezclas" as *;
+
+.segmented {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xs);
+  padding: var(--space-xs);
+  border-radius: var(--radius-full);
+  background-color: var(--color-text-primary);
+
+  &__option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: var(--space-sm);
+    border-radius: var(--radius-full);
+    color: var(--color-surface);
+    font: var(--font-label);
+    text-align: center;
+    text-decoration: none;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: background-color var(--duration-fast) ease;
+    }
+
+    &:focus-visible {
+      @include focus-ring(var(--color-surface));
+    }
+
+    &[aria-current="page"] {
+      background-color: var(--color-surface-card);
+      color: var(--color-text-primary);
+    }
+  }
+}

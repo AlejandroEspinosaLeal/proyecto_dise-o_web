@@ -1,0 +1,58 @@
+@use "../tools/mezclas" as *;
+
+.button {
+  --button-bg: var(--color-primary);
+  --button-bg-hover: color-mix(in oklch, var(--color-primary), black 15%);
+  --button-fg: var(--color-on-primary);
+  --button-border: var(--button-bg);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: 2.75rem;
+  padding: var(--space-sm) var(--space-lg);
+  border: 2px solid var(--button-border);
+  border-radius: var(--radius-md);
+  background-color: var(--button-bg);
+  color: var(--button-fg);
+  font: var(--font-button);
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: background-color var(--duration-fast) ease;
+  }
+
+  &:hover {
+    background-color: var(--button-bg-hover);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &--secondary {
+    --button-bg: transparent;
+    --button-border: var(--color-primary);
+    --button-bg-hover: color-mix(in oklch, var(--color-primary), transparent 90%);
+    --button-fg: var(--color-primary);
+  }
+
+  &--danger {
+    --button-bg: var(--color-danger-bg);
+    --button-bg-hover: color-mix(in oklch, var(--color-danger-bg), black 15%);
+    --button-fg: var(--color-on-error);
+  }
+
+  &--block {
+    inline-size: 100%;
+  }
+}

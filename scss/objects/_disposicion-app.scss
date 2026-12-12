@@ -1,0 +1,12 @@
+@use "../settings/puntos-de-corte" as *;
+@use "../tools/mezclas" as *;
+
+.app-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-block-size: 100dvh;
+
+  @include from($bp-md) {
+    grid-template-columns: 17rem minmax(0, 1fr);
+  }
+}

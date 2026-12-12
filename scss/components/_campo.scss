@@ -1,0 +1,94 @@
+@use "../tools/mezclas" as *;
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+
+  &__label {
+    font: var(--font-label);
+    color: var(--color-text-primary);
+  }
+
+  &__error {
+    display: none;
+    color: var(--color-error-text);
+    font: var(--font-label);
+  }
+
+  &:has(.input:user-invalid) &__error {
+    display: block;
+  }
+}
+
+.input,
+.select {
+  min-height: 2.75rem;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-card);
+  color: var(--color-text-primary);
+  accent-color: var(--color-primary);
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  &:user-invalid {
+    border-color: var(--color-error);
+    border-width: 2px;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+  }
+}
+
+.form-legend {
+  font: var(--font-label);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-block-end: var(--space-sm);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-height: 2.75rem;
+  font: var(--font-body);
+  cursor: pointer;
+
+  &__input {
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    accent-color: var(--color-primary);
+    flex: none;
+  }
+}
+
+.chip {
+  inline-size: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-card);
+  color: var(--color-text-primary);
+  font: var(--font-label);
+  cursor: pointer;
+
+  &:has(input:checked) {
+    border-color: var(--color-primary);
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+  &:has(input:focus-visible) {
+    @include focus-ring;
+  }
+}

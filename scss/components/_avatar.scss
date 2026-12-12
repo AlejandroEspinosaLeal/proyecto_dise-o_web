@@ -1,0 +1,20 @@
+.avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 3rem;
+  aspect-ratio: 1;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-avatar);
+  color: var(--color-on-avatar);
+  font: var(--font-label);
+
+  &--sm {
+    inline-size: 2.25rem;
+  }
+
+  &--lg {
+    inline-size: 5rem;
+    font-size: 1.25rem;
+  }
+}

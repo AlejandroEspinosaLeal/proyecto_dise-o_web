@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Partida finalizada · SquadMatch</title>
+  <meta name="description" content="Valora a tu compañero de partida, guárdalo como compañero fijo o reporta un comportamiento tóxico.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="app-layout">
+  <header class="app-sidebar">
+    <section class="brand" aria-label="SquadMatch">
+      <p class="brand__mark" aria-hidden="true">L</p>
+      <p class="brand__name">SquadMatch</p>
+    </section>
+    <nav class="app-sidebar__nav" aria-label="Principal">
+      <ul class="app-sidebar__list" role="list">
+        <li><a class="app-sidebar__link" href="menu-principal.html">Menu</a></li>
+        <li><a class="app-sidebar__link" href="buscar-companeros.html">Buscar Compañeros</a></li>
+        <li><a class="app-sidebar__link" href="chat.html" aria-current="page">Chats y Quedadas</a></li>
+      </ul>
+    </nav>
+    <section class="app-sidebar__profile" aria-label="Tu perfil">
+      <p class="avatar avatar--sm" aria-hidden="true">AV</p>
+      <section>
+        <p class="app-sidebar__user">Jugador_1</p>
+        <p class="app-sidebar__rating">★ 4.9 (42)</p>
+      </section>
+    </section>
+  </header>
+  <main class="app-main">
+    <header class="app-main__header">
+      <h1>Partida Finalizada</h1>
+    </header>
+    <section class="panel rating-card" aria-labelledby="teammate-title">
+      <p class="avatar avatar--lg" aria-hidden="true">J2</p>
+      <section class="stack">
+        <h2 id="teammate-title">Jugador_2</h2>
+        <p class="rating-card__meta">Valorant Competitivo · Rol: Mid Lane</p>
+      </section>
+      <form class="rating-card__actions stack" action="menu-principal.html" method="get">
+        <fieldset>
+          <legend class="visually-hidden">Tu valoración de 1 a 5 estrellas</legend>
+          <section class="rating">
+            <label class="rating__option">
+              <input class="visually-hidden" type="radio" name="valoracion" value="5" checked aria-label="5 estrellas">★</label>
+            <label class="rating__option">
+              <input class="visually-hidden" type="radio" name="valoracion" value="4" aria-label="4 estrellas">★</label>
+            <label class="rating__option">
+              <input class="visually-hidden" type="radio" name="valoracion" value="3" aria-label="3 estrellas">★</label>
+            <label class="rating__option">
+              <input class="visually-hidden" type="radio" name="valoracion" value="2" aria-label="2 estrellas">★</label>
+            <label class="rating__option">
+              <input class="visually-hidden" type="radio" name="valoracion" value="1" aria-label="1 estrella">★</label>
+          </section>
+        </fieldset>
+        <button class="button button--block" type="submit">Guardar como compañero fijo y enviar</button>
+        <p><a class="button button--block" href="menu-principal.html">Solo enviar valoración</a></p>
+        <button class="button button--danger button--block" type="button">Reportar comportamiento tóxico</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

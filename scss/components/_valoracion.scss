@@ -1,0 +1,34 @@
+@use "../tools/mezclas" as *;
+
+// El HTML va en orden 5→1 y el contenedor en row-reverse:
+// así, al marcar una estrella, se colorean ella y todas las visualmente anteriores.
+.rating {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: var(--space-xs);
+
+  &__option {
+    display: grid;
+    place-items: center;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    border-radius: var(--radius-sm);
+    color: var(--color-text-secondary);
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+
+    &:has(input:focus-visible) {
+      @include focus-ring;
+    }
+
+    &:has(input:checked) {
+      color: var(--color-primary);
+    }
+
+    &:has(input:checked) ~ .rating__option {
+      color: var(--color-primary);
+    }
+  }
+}

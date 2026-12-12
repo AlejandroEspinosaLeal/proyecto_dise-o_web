@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Personaliza tu perfil · SquadMatch</title>
+  <meta name="description" content="Elige tus roles principales, tu disponibilidad y cómo te comunicas con tu equipo.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <main class="onboarding container stack">
+    <header class="stack">
+      <nav aria-label="Progreso de registro">
+        <ol class="steps" role="list">
+          <li class="steps__item">1. Selección de Juego</li>
+          <li class="steps__item">2. Conexión de Cuenta</li>
+          <li class="steps__item" aria-current="step">3. Perfil de Jugador</li>
+        </ol>
+      </nav>
+      <h1>Personaliza tu perfil</h1>
+    </header>
+    <form class="stack" action="menu-principal.html" method="get">
+      <section class="grid" aria-label="Preferencias del perfil">
+        <fieldset class="panel profile-options">
+          <legend class="visually-hidden">Roles principales</legend>
+          <h2 class="profile-options__title">Roles principales</h2>
+          <ul class="stack" role="list">
+            <li>
+              <label class="chip">
+                <input class="visually-hidden" type="checkbox" name="roles" value="mid-lane" checked>
+                Mid Lane
+              </label>
+            </li>
+            <li>
+              <label class="chip">
+                <input class="visually-hidden" type="checkbox" name="roles" value="jungla">
+                Jungla
+              </label>
+            </li>
+            <li>
+              <label class="chip">
+                <input class="visually-hidden" type="checkbox" name="roles" value="adc">
+                ADC
+              </label>
+            </li>
+          </ul>
+        </fieldset>
+        <fieldset class="panel profile-options">
+          <legend class="visually-hidden">Disponibilidad</legend>
+          <h2 class="profile-options__title">Disponibilidad</h2>
+          <ul class="stack" role="list">
+            <li>
+              <label class="check">
+                <input class="check__input" type="checkbox" name="disponibilidad" value="tardes" checked>
+                Tardes entre semana
+              </label>
+            </li>
+            <li>
+              <label class="check">
+                <input class="check__input" type="checkbox" name="disponibilidad" value="noches">
+                Noches
+              </label>
+            </li>
+            <li>
+              <label class="check">
+                <input class="check__input" type="checkbox" name="disponibilidad" value="fines-de-semana">
+                Fines de semana
+              </label>
+            </li>
+          </ul>
+        </fieldset>
+        <fieldset class="panel profile-options">
+          <legend class="visually-hidden">Comunicación</legend>
+          <h2 class="profile-options__title">Comunicación</h2>
+          <ul class="stack" role="list">
+            <li>
+              <label class="check">
+                <input class="check__input" type="radio" name="comunicacion" value="voz" checked>
+                Voz activa
+              </label>
+            </li>
+            <li>
+              <label class="check">
+                <input class="check__input" type="radio" name="comunicacion" value="texto">
+                Solo texto
+              </label>
+            </li>
+          </ul>
+        </fieldset>
+      </section>
+      <p class="onboarding__actions">
+        <button class="button onboarding__submit" type="submit">Continuar</button>
+      </p>
+    </form>
+  </main>
+</body>
+</html>

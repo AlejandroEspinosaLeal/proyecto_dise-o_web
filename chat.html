@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Sala de chat y quedada · SquadMatch</title>
+  <meta name="description" content="Chat con jugador_2: acuerda la quedada y únete a la voz de Discord.">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="app-layout">
+  <header class="app-sidebar">
+    <section class="brand" aria-label="SquadMatch">
+      <p class="brand__mark" aria-hidden="true">L</p>
+      <p class="brand__name">SquadMatch</p>
+    </section>
+    <nav class="app-sidebar__nav" aria-label="Principal">
+      <ul class="app-sidebar__list" role="list">
+        <li><a class="app-sidebar__link" href="menu-principal.html">Menu</a></li>
+        <li><a class="app-sidebar__link" href="buscar-companeros.html">Buscar Compañeros</a></li>
+        <li><a class="app-sidebar__link" href="chat.html" aria-current="page">Chats y Quedadas</a></li>
+      </ul>
+    </nav>
+    <section class="app-sidebar__profile" aria-label="Tu perfil">
+      <p class="avatar avatar--sm" aria-hidden="true">AV</p>
+      <section>
+        <p class="app-sidebar__user">Jugador_1</p>
+        <p class="app-sidebar__rating">★ 4.9 (42)</p>
+      </section>
+    </section>
+  </header>
+  <main class="app-main">
+    <header class="app-main__header">
+      <h1>Sala de Chat y Quedada</h1>
+    </header>
+    <section class="panel" aria-labelledby="chat-person-title">
+      <header class="chat-header">
+        <p class="avatar" aria-hidden="true">J2</p>
+        <section class="chat-header__title">
+          <h2 id="chat-person-title">Jugador_2</h2>
+          <p class="chat-header__meta">Platino 2 · Micro Activo</p>
+        </section>
+        <button class="button button--secondary" type="button">Voz Discord</button>
+      </header>
+      <ul class="message-list" role="list">
+        <li><p class="message">¡Hola! He visto que juegas Mid Lane, ¿te apetece una partida?</p></li>
+        <li><p class="message message--own">¡Claro! Estoy en Platino 2, como tú.</p></li>
+        <li><p class="message">Perfecto, si tienes micro mejor. Yo me conecto por Discord.</p></li>
+        <li><p class="message message--own">Hecho. ¿Empezamos en 10 minutos?</p></li>
+        <li><p class="message">Sí, te espero en el lobby. Sin prisas y con buen rollo.</p></li>
+        <li><p class="message message--own">Ya estoy dentro. ¡A jugar!</p></li>
+      </ul>
+      <form class="chat-form cluster">
+        <label class="visually-hidden" for="mensaje">Escribe un mensaje</label>
+        <input class="input chat-form__input" type="text" id="mensaje" name="mensaje" placeholder="Escribe un mensaje..." autocomplete="off" required>
+        <button class="button" type="submit">Enviar</button>
+      </form>
+    </section>
+    <p class="app-main__section">
+      <a class="button button--secondary" href="valorar-companero.html">Terminar partida y valorar</a>
+    </p>
+  </main>
+</body>
+</html>

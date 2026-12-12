@@ -1,0 +1,73 @@
+:root {
+  color-scheme: light dark;
+
+  /* Primitivos (Órbita 2) */
+  --purple-50: #FAF6FE;
+  --purple-100: #F3EAFD;
+  --purple-200: #EAD9FB;
+  --purple-300: #D9BBF7;
+  --purple-400: #C18FF1;
+  --purple-500: #A964E8;
+  --purple-600: #9444D9;
+  --purple-700: #7E32BE;
+  --purple-800: #7431A9;
+  --purple-900: #58267D;
+  --slate-50: #F8FAFC;
+  --slate-100: #F1F5F9;
+  --slate-200: #E2E8F0;
+  --slate-300: #CBD5E1;
+  --slate-400: #94A3B8;
+  --slate-500: #64748B;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-800: #1E293B;
+  --slate-900: #0F172A;
+  --red-500: #EF4444;
+  --green-500: #22C55E;
+  --yellow-500: #F5C60B;
+  --base-white: #FFFFFF;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 999px;
+
+  /* Semánticos de color (claro / oscuro, de la tabla de la Órbita 2) */
+  --color-primary: light-dark(var(--purple-600), var(--purple-400));
+  --color-on-primary: light-dark(var(--base-white), var(--slate-900));
+  --color-surface: light-dark(var(--slate-50), var(--slate-900));
+  --color-surface-card: light-dark(var(--base-white), var(--slate-800));
+  --color-surface-raised: light-dark(var(--base-white), var(--slate-700));
+  --color-text-primary: light-dark(var(--slate-900), var(--slate-50));
+  --color-text-secondary: light-dark(var(--slate-500), var(--slate-400));
+  --color-border: light-dark(var(--slate-500), var(--slate-500));
+  --color-border-soft: light-dark(var(--slate-200), var(--slate-700));
+  --color-error: light-dark(var(--red-500), var(--red-500));
+  --color-success: light-dark(var(--green-500), var(--green-500));
+  --color-warning: light-dark(var(--yellow-500), var(--yellow-500));
+  --color-on-error: light-dark(var(--base-white), var(--slate-900));
+  --color-error-text: light-dark(color-mix(in oklch, var(--red-500), black 30%), color-mix(in oklch, var(--red-500), white 25%));
+  --color-danger-bg: light-dark(color-mix(in oklch, var(--red-500), black 30%), var(--red-500));
+  --color-surface-avatar: light-dark(var(--purple-200), var(--purple-800));
+  --color-on-avatar: light-dark(var(--purple-900), var(--purple-100));
+  --color-chat-other: light-dark(var(--slate-100), var(--slate-700));
+  --color-chat-own: light-dark(var(--purple-100), var(--purple-900));
+
+  /* Tipografía (tamaños de Figma en rem, línea sin unidad) */
+  --font-family-base: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading-1: 700 clamp(1.75rem, 1.4rem + 2vw, 2.5rem) / 1.2 var(--font-family-base);
+  --font-heading-2: 700 1.5rem / 1.3 var(--font-family-base);
+  --font-heading-3: 600 1.125rem / 1.4 var(--font-family-base);
+  --font-body: 400 1rem / 1.5 var(--font-family-base);
+  --font-label: 600 0.875rem / 1.43 var(--font-family-base);
+  --font-button: 700 0.875rem / 1.43 var(--font-family-base);
+
+  /* Elevación y movimiento */
+  --elevation-1: 0 1px 3px rgb(0 0 0 / 12%);
+  --elevation-2: 0 4px 16px rgb(0 0 0 / 16%);
+  --duration-fast: 150ms;
+}

@@ -1,0 +1,23 @@
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--color-text-secondary);
+  font: var(--font-label);
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+
+    &:not(:last-child)::after {
+      content: "→";
+    }
+
+    &[aria-current="step"] {
+      color: var(--color-text-primary);
+      font-weight: 700;
+    }
+  }
+}

@@ -1,0 +1,22 @@
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+
+  &__mark {
+    display: grid;
+    place-items: center;
+    inline-size: 2.25rem;
+    aspect-ratio: 1;
+    border: 2px solid var(--color-text-primary);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-surface-card);
+    color: var(--color-text-primary);
+    font: var(--font-label);
+  }
+
+  &__name {
+    font: var(--font-heading-3);
+    color: var(--color-text-secondary);
+  }
+}

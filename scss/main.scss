@@ -1,0 +1,49 @@
+@use "sass:meta";
+
+@layer settings, generic, elements, objects, components, utilities;
+
+@layer settings {
+  @include meta.load-css("settings/propiedades-personalizadas");
+}
+
+@layer generic {
+  @include meta.load-css("generic/restablecimiento");
+}
+
+@layer elements {
+  @include meta.load-css("elements/pagina");
+}
+
+@layer objects {
+  @include meta.load-css("objects/contenedor");
+  @include meta.load-css("objects/pila");
+  @include meta.load-css("objects/cuadricula");
+  @include meta.load-css("objects/grupo");
+  @include meta.load-css("objects/disposicion-app");
+}
+
+@layer components {
+  @include meta.load-css("components/boton");
+  @include meta.load-css("components/marca");
+  @include meta.load-css("components/campo");
+  @include meta.load-css("components/segmentado");
+  @include meta.load-css("components/pasos");
+  @include meta.load-css("components/panel");
+  @include meta.load-css("components/etiqueta");
+  @include meta.load-css("components/avatar");
+  @include meta.load-css("components/opcion-juego");
+  @include meta.load-css("components/tarjeta-jugador");
+  @include meta.load-css("components/barra-lateral");
+  @include meta.load-css("components/aviso");
+  @include meta.load-css("components/dialogo");
+  @include meta.load-css("components/mensaje");
+  @include meta.load-css("components/valoracion");
+  @include meta.load-css("components/pagina-inicio");
+  @include meta.load-css("components/pagina-acceso");
+  @include meta.load-css("components/pagina-registro");
+  @include meta.load-css("components/pagina-aplicacion");
+}
+
+@layer utilities {
+  @include meta.load-css("utilities/visualmente-oculto");
+}

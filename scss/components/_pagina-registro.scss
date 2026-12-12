@@ -1,0 +1,49 @@
+@use "../settings/puntos-de-corte" as *;
+@use "../tools/mezclas" as *;
+
+.onboarding {
+  padding-block: var(--space-xl);
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-block-start: var(--space-lg);
+  }
+
+  &__submit {
+    inline-size: 100%;
+
+    @include from($bp-md) {
+      inline-size: auto;
+      min-inline-size: 20rem;
+    }
+  }
+}
+
+.option-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+
+  &__eyebrow {
+    color: var(--color-text-secondary);
+    font: var(--font-label);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  &__spacer {
+    flex: 1;
+    min-block-size: var(--space-xl);
+  }
+}
+
+.profile-options {
+  min-block-size: 100%;
+  align-content: start;
+
+  &__title {
+    font: var(--font-heading-2);
+    margin-block-end: var(--space-md);
+  }
+}
