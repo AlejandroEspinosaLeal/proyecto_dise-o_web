@@ -1,7 +1,6 @@
 # SquadMatch: Órbita 3, maquetación
 
 **Aplicación publicada:** https://alejandroespinosaleal.github.io/proyecto_dise-o_web/
-**Página de componentes:** https://alejandroespinosaleal.github.io/proyecto_dise-o_web/componentes.html
 **Autor:** Alejandro Espinosa Leal · **Módulo:** Diseño de Interfaces Web
 
 Aquí está mi maquetación de SquadMatch en HTML y Sass, pasada desde el sistema de Figma de la Órbita 2. La corrección empieza por [`ORBITA3.md`](./ORBITA3.md).
@@ -19,7 +18,6 @@ Aquí está mi maquetación de SquadMatch en HTML y Sass, pasada desde el sistem
 9. [`jugadores-compatibles.html`](./jugadores-compatibles.html) — Jugadores Compatibles
 10. [`chat.html`](./chat.html) — Sala de Chat y Quedada
 11. [`valorar-companero.html`](./valorar-companero.html) — Partida Finalizada
-12. [`componentes.html`](./componentes.html) — Página de componentes
 
 ## Compilar
 
